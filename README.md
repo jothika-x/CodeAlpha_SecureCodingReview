@@ -19,14 +19,16 @@ Secure Coding Review of a Python authentication system demonstrating vulnerabili
 - Database: SQLite
 - Operating System: Kali Linux (WSL)
 - Static Analysis Tool: Bandit
-
+  
 ---
 
 ##  Project Structure
 CodeAlpha_SecureCodingReview/
-├── insecure_code.py
-├── secure_code.py
+└── insecure_code.py
+└── secure_code.py
 └── README.md
+
+---
 
 ##  Commands Used
 The following commands were used to create the project, run the applications, and perform static security analysis:
@@ -55,12 +57,18 @@ Runs the secure application.
 bandit secure_code.py  
 Analyzes the secure code to confirm vulnerabilities are fixed.
 
+---
+
 ##  Vulnerabilities Identified
 - SQL Injection
 - Hardcoded credentials
 - Plain text password storage
 
+---
+
 ##  Security Fixes Applied
 - Parameterized SQL queries
 - Password hashing (SHA-256)
 - Removal of hardcoded credentials
+
+---
